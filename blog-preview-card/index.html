@@ -1,0 +1,45 @@
+<!DOCTYPE html> <!-- tells the browser this is an HTML5 page -->
+<html lang="en"> <!-- page language, used by screen readers -->
+<head> <!-- invisible page info lives here -->
+  <meta charset="UTF-8"> <!-- lets the page show any character correctly -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- makes the page fit the device width -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png"> <!-- tab icon -->
+
+  <title>Frontend Mentor | Blog preview card</title> <!-- text shown on the browser tab -->
+
+  <link rel="stylesheet" href="./styles.css"> <!-- connects your stylesheet (you write this file) -->
+</head> <!-- end of head -->
+<body> <!-- everything visible lives here -->
+
+  <main> <!-- the one main area of the page -->
+    <article class="card"> <!-- the card is a self-contained piece of content, so article fits -->
+
+      <img class="card__image" src="./assets/images/illustration-article.svg" alt="" width="336" height="201"> <!-- decorative illustration: empty alt tells screen readers to skip it -->
+
+      <div class="card__body"> <!-- wrapper for the text so you can give it padding -->
+        <p class="card__tag">Learning</p> <!-- the yellow category label -->
+
+        <p class="card__date">Published <time datetime="2023-12-21">21 Dec 2023</time></p> <!-- time gives the date a machine-readable form -->
+
+        <h1 class="card__title"> <!-- the card title is the main heading of the page -->
+          <a class="card__link" href="#">HTML &amp; CSS foundations</a> <!-- the title is a link, so it needs hover and focus styles -->
+        </h1> <!-- end of title -->
+
+        <p class="card__description">These languages are the backbone of every website, defining structure, content, and presentation.</p> <!-- short summary of the post -->
+
+        <div class="card__author"> <!-- groups the avatar and the name -->
+          <img class="card__avatar" src="./assets/images/image-avatar.webp" alt="" width="64" height="65"> <!-- empty alt because the name sits right next to it -->
+          <p class="card__author-name">Greg Hooper</p> <!-- the author's name -->
+        </div> <!-- end of author -->
+      </div> <!-- end of body -->
+
+    </article> <!-- end of card -->
+  </main> <!-- end of main -->
+
+  <footer class="attribution"> <!-- credit line, kept outside main -->
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. <!-- challenge credit -->
+    Coded by <a href="https://guerz.lol">Guerz</a>. <!-- your credit -->
+  </footer> <!-- end of footer -->
+</body> <!-- end of body -->
+</html> <!-- end of page -->

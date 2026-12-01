@@ -10,6 +10,7 @@ Live at [frontend.guerz.lol](https://frontend.guerz.lol/).
 |---|---|---|---|
 | QR code component | Flexbox centering, a variable font with `@font-face` | [QR Code Component](./QR%20Code%20Component) | [View](https://frontend.guerz.lol/QR%20Code%20Component/) |
 | Four card feature section | CSS Grid placement, mobile-first media query | [four-card-feature-section](./four-card-feature-section) | [View](https://frontend.guerz.lol/four-card-feature-section/) |
+| Blog preview card | CSS Grid centering, local Figtree fonts with `@font-face`, keyboard focus styles | [blog-preview-card](./blog-preview-card) | [View](https://frontend.guerz.lol/blog-preview-card/) |
 
 ## How the repo is laid out
 

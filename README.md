@@ -2,15 +2,16 @@
 
 My solutions to [Frontend Mentor](https://www.frontendmentor.io/profile/gitguerz) challenges, one folder per challenge. Everything here is HTML and CSS only for now.
 
-Live at [frontend.guerz.lol](https://frontend.guerz.lol/).
+Live at [frontendmentor.guerz.lol](https://frontendmentor.guerz.lol/).
 
 ## Challenges
 
 | Challenge | What I practiced | Code | Live |
 |---|---|---|---|
-| QR code component | Flexbox centering, a variable font with `@font-face` | [QR Code Component](./QR%20Code%20Component) | [View](https://frontend.guerz.lol/QR%20Code%20Component/) |
-| Four card feature section | CSS Grid placement, mobile-first media query | [four-card-feature-section](./four-card-feature-section) | [View](https://frontend.guerz.lol/four-card-feature-section/) |
-| Blog preview card | CSS Grid centering, local Figtree fonts with `@font-face`, keyboard focus styles | [blog-preview-card](./blog-preview-card) | [View](https://frontend.guerz.lol/blog-preview-card/) |
+| QR code component | Flexbox centering, a variable font with `@font-face` | [QR Code Component](./QR%20Code%20Component) | [View](https://frontendmentor.guerz.lol/QR%20Code%20Component/) |
+| Four card feature section | CSS Grid placement, mobile-first media query | [four-card-feature-section](./four-card-feature-section) | [View](https://frontendmentor.guerz.lol/four-card-feature-section/) |
+| Blog preview card | CSS Grid centering, local Figtree fonts with `@font-face`, keyboard focus styles | [blog-preview-card](./blog-preview-card) | [View](https://frontendmentor.guerz.lol/blog-preview-card/) |
+| Social links profile | Flexbox centering on `main`, CSS Grid for the link list, a mobile media query, keyboard focus styles | [social-links-profile](./social-links-profile) | [View](https://frontendmentor.guerz.lol/social-links-profile/) |
 
 ## How the repo is laid out
 

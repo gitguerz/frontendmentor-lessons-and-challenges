@@ -22,6 +22,26 @@
         <ul class="gallery"> <!-- a list of cards, so a screen reader announces how many there are -->
 
           <!-- Newest completed challenge -->
+          <li class="gallery__item"> <!-- one list item per card -->
+            <article class="card card--social"> <!-- card for the social links profile; modifier class for its own styling -->
+              <img class="card__image" src="social-links-profile/screenshot-desktop.png" alt="Desktop view of the social links profile: a dark card with a photo, name, location, short bio, and five stacked link buttons, centered on a near-black background" width="727" height="471" loading="lazy"> <!-- desktop screenshot; width and height stop layout shift -->
+              <div class="card__body"> <!-- text wrapper -->
+                <h3 class="card__title">Social links profile</h3> <!-- card heading, one level under the h2 -->
+                <p class="card__text">Flexbox centering, a CSS Grid link list, a mobile media query, and keyboard focus styles.</p> <!-- what I practiced -->
+                <ul class="card__tags"> <!-- skills used -->
+                  <li class="card__tag">HTML</li> <!-- tag -->
+                  <li class="card__tag">CSS</li> <!-- tag -->
+                  <li class="card__tag">Flexbox</li> <!-- tag -->
+                  <li class="card__tag">CSS Grid</li> <!-- tag -->
+                </ul>
+                <p class="card__links"> <!-- the two links -->
+                  <a class="card__link card__link--live" href="social-links-profile/">View the social links profile live</a> <!-- opens the live build -->
+                  <a class="card__link card__link--code" href="https://github.com/gitguerz/frontendmentor-lessons-and-challenges/tree/main/social-links-profile">See the social links profile code</a> <!-- opens the folder on GitHub -->
+                </p>
+              </div>
+            </article>
+          </li>
+
           <li class="gallery__item">
             <article class="card">
               <img class="card__image" src="blog-preview-card/assets/images/illustration-article.svg" alt="" width="336" height="201" loading="lazy">

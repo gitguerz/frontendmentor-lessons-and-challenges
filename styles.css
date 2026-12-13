@@ -165,6 +165,12 @@ main { /* the main content area */
   line-height: 1.1; /* tight lines */
 }
 
+.card__date { /* the "Shipped <date>" line under the title */
+  margin: -0.5rem 0 0; /* pulls it up so it sits close under the title (the body gap is 1rem) */
+  font-size: 0.875rem; /* smaller than the description text */
+  font-weight: 600; /* a little weight so it stays readable at the smaller size */
+}
+
 .card__text { /* short description */
   margin: 0; /* spacing comes from the gap above */
 }

@@ -12,6 +12,7 @@ Live at [frontendmentor.guerz.lol](https://frontendmentor.guerz.lol/).
 | Four card feature section | CSS Grid placement, mobile-first media query | [four-card-feature-section](./four-card-feature-section) | [View](https://frontendmentor.guerz.lol/four-card-feature-section/) |
 | Blog preview card | CSS Grid centering, local Figtree fonts with `@font-face`, keyboard focus styles | [blog-preview-card](./blog-preview-card) | [View](https://frontendmentor.guerz.lol/blog-preview-card/) |
 | Social links profile | Flexbox centering on `main`, CSS Grid for the link list, a mobile media query, keyboard focus styles | [social-links-profile](./social-links-profile) | [View](https://frontendmentor.guerz.lol/social-links-profile/) |
+| Recipe page | Semantic HTML, a mobile-first layout with a wrapper div, local fonts with `@font-face`, `::marker`, a styled data table | [recipe-page](./recipe-page) | [View](https://frontendmentor.guerz.lol/recipe-page/) |
 
 ## How the repo is laid out
 

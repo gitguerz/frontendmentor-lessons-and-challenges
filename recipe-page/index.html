@@ -1,0 +1,97 @@
+<!DOCTYPE html> <!-- tells the browser this is a modern HTML5 page -->
+<html lang="en"> <!-- the root of the page; lang="en" says the content is in English (helps screen readers) -->
+<head> <!-- information ABOUT the page (not shown on the page itself) -->
+  <meta charset="UTF-8"> <!-- lets the page show all characters and symbols correctly -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png"> <!-- the little icon on the browser tab -->
+
+  <title>Frontend Mentor | Recipe page</title> <!-- the text shown on the browser tab -->
+
+  <link rel="stylesheet" href="styles.css"> <!-- connects the page to your CSS file -->
+
+</head> <!-- end of the head -->
+<body> <!-- everything people can see on the page goes inside the body -->
+
+  <main> <!-- the one main thing this page is about; screen readers can jump straight to it -->
+
+    <article class="recipe"> <!-- a self-contained piece of content (one recipe); this will become the white card -->
+
+      <img class="recipe__image" src="./assets/images/image-omelette.jpeg" alt="A folded omelette filled with spinach and herbs, plated next to an orange spread"> <!-- the photo; the alt text describes it for people who can't see it -->
+
+      <div class="recipe__content"> <!-- wrapper around all the text content, so it can have its own padding while the photo stays free to touch the card edges -->
+
+        <h1>Simple Omelette Recipe</h1> <!-- the page's main title; use only one h1 per page -->
+
+        <p>An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked to perfection, optionally filled with your choice of cheese, vegetables, or meats.</p> <!-- the short intro paragraph under the title -->
+
+        <section class="prep-time"> <!-- a themed group of content: the preparation time box (the pink one) -->
+          <h2 class="prep-heading">Preparation time</h2> <!-- heading for this section -->
+          <ul> <!-- an unordered (bulleted) list, because the order of these three doesn't matter -->
+            <li><strong>Total</strong>: Approximately 10 minutes</li> <!-- strong makes the label bold and tells screen readers it matters -->
+            <li><strong>Preparation</strong>: 5 minutes</li> <!-- second item in the list -->
+            <li><strong>Cooking</strong>: 5 minutes</li> <!-- third item in the list -->
+          </ul> <!-- end of the preparation time list -->
+        </section> <!-- end of the preparation time section -->
+
+        <section class="ingredients"> <!-- the ingredients section -->
+          <h2>Ingredients</h2> <!-- heading for this section -->
+          <ul> <!-- bulleted list, because ingredients don't have to be used in a set order -->
+            <li>2-3 large eggs</li> <!-- ingredient 1 -->
+            <li>Salt, to taste</li> <!-- ingredient 2 -->
+            <li>Pepper, to taste</li> <!-- ingredient 3 -->
+            <li>1 tablespoon of butter or oil</li> <!-- ingredient 4 -->
+            <li>Optional fillings: cheese, diced vegetables, cooked meats, herbs</li> <!-- ingredient 5 -->
+          </ul> <!-- end of the ingredients list -->
+        </section> <!-- end of the ingredients section -->
+
+        <section class="instructions"> <!-- the instructions section -->
+          <h2>Instructions</h2> <!-- heading for this section -->
+          <ol> <!-- an ordered (numbered) list, because the steps have to happen in order -->
+            <li><strong>Beat the eggs</strong>: In a bowl, beat the eggs with a pinch of salt and pepper until they are well mixed. You can add a tablespoon of water or milk for a fluffier texture.</li> <!-- step 1 -->
+            <li><strong>Heat the pan</strong>: Place a non-stick frying pan over medium heat and add butter or oil.</li> <!-- step 2 -->
+            <li><strong>Cook the omelette</strong>: Once the butter is melted and bubbling, pour in the eggs. Tilt the pan to ensure the eggs evenly coat the surface.</li> <!-- step 3 -->
+            <li><strong>Add fillings (optional)</strong>: When the eggs begin to set at the edges but are still slightly runny in the middle, sprinkle your chosen fillings over one half of the omelette.</li> <!-- step 4 -->
+            <li><strong>Fold and serve</strong>: As the omelette continues to cook, carefully lift one edge and fold it over the fillings. Let it cook for another minute, then slide it onto a plate.</li> <!-- step 5 -->
+            <li><strong>Enjoy</strong>: Serve hot, with additional salt and pepper if needed.</li> <!-- step 6 -->
+          </ol> <!-- end of the instructions list -->
+        </section> <!-- end of the instructions section -->
+
+        <section class="nutrition"> <!-- the nutrition section -->
+          <h2>Nutrition</h2> <!-- heading for this section -->
+          <p>The table below shows nutritional values per serving without the additional fillings.</p> <!-- a sentence introducing the table -->
+          <table> <!-- a table, because this is data that lines up in rows and columns -->
+            <tbody> <!-- the body of the table (all the rows of data) -->
+              <tr> <!-- one row: calories -->
+                <th scope="row">Calories</th> <!-- row heading; scope="row" tells screen readers it labels the cells to its right -->
+                <td>277kcal</td> <!-- the value for this row -->
+              </tr> <!-- end of the calories row -->
+              <tr> <!-- one row: carbs -->
+                <th scope="row">Carbs</th> <!-- row heading -->
+                <td>0g</td> <!-- the value for this row -->
+              </tr> <!-- end of the carbs row -->
+              <tr> <!-- one row: protein -->
+                <th scope="row">Protein</th> <!-- row heading -->
+                <td>20g</td> <!-- the value for this row -->
+              </tr> <!-- end of the protein row -->
+              <tr> <!-- one row: fat -->
+                <th scope="row">Fat</th> <!-- row heading -->
+                <td>22g</td> <!-- the value for this row -->
+              </tr> <!-- end of the fat row -->
+            </tbody> <!-- end of the table body -->
+          </table> <!-- end of the table -->
+        </section> <!-- end of the nutrition section -->
+
+      </div> <!-- end of the text content wrapper -->
+
+    </article> <!-- end of the recipe card -->
+
+  </main> <!-- end of the main content -->
+
+  <footer class="attribution"> <!-- the footer: credits for the challenge and the person who built it -->
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. <!-- link back to Frontend Mentor -->
+    Coded by <a href="https://guerz.lol">Nicholas Guerzon</a>. <!-- link to your portfolio -->
+  </footer> <!-- end of the footer -->
+
+</body> <!-- end of the body -->
+</html> <!-- end of the page -->

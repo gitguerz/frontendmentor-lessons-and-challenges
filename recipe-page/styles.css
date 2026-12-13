@@ -1,0 +1,214 @@
+/* ==================== FONTS ==================== */
+
+@font-face {
+  font-family: 'Young Serif'; /* defines a new font family called Young Serif */
+  src: url('./assets/fonts/young-serif/YoungSerif-Regular.ttf') format('truetype'); /* specifies the font file's relative path and format */
+  font-weight: 400; /* identifies this font as its regular weight */
+}
+
+@font-face {
+  font-family: 'Outfit'; /* defines a new font family called Outfit */
+  src: url('./assets/fonts/outfit/Outfit-VariableFont_wght.ttf') format('truetype'); /* specifies the variable font file's relative path and format */
+  font-weight: 100 900; /* allows font weights ranging from 100 to 900 */
+}
+
+/* ==================== BASE STYLES ==================== */
+
+body {
+  margin: 0; /* removes the browser's default body margin */
+  font-family: 'Outfit', sans-serif; /* sets the default font with a sans-serif fallback */
+  font-size: 1rem; /* sets the base font size to 16px */
+  font-weight: 400; /* sets the default font weight to regular */
+  color: hsl(30, 10%, 34%); /* sets the text color to Stone 600 */
+  background-color: white; /* sets the page background to white on mobile */
+  line-height: 1.5; /* sets line spacing to 1.5 times the element's font size */
+}
+
+/* ==================== TYPOGRAPHY ==================== */
+
+h1, h2 {
+  font-family: 'Young Serif', serif; /* applies Young Serif to both headings with a serif fallback */
+  font-weight: 400; /* overrides the browser's default bold heading weight */
+}
+
+h1 {
+  color: hsl(24, 5%, 18%); /* Stone 900 */
+  font-size: 2.25rem; /* sets the mobile title size to 36px */
+  line-height: 1; /* creates tighter spacing when the title wraps onto multiple lines */
+  margin-top: 0; /* removes the browser's default top margin */
+  margin-bottom: 1.5rem; /* creates 24px of space beneath the title */
+}
+
+h2 {
+  font-size: 1.75rem; /* sets section headings to 28px */
+  color: hsl(14, 45%, 36%); /* Brown 800 */
+  margin-top: 0; /* removes the browser's default top margin */
+  margin-bottom: 1.5rem; /* creates 24px of space beneath each section heading */
+}
+
+p {
+  margin: 0; /* removes default paragraph margins for more predictable spacing */
+}
+
+/* ==================== RECIPE CARD ==================== */
+
+/* Recipe card - mobile first */
+.recipe {
+  background-color: white; /* sets the recipe card's background to white */
+  box-sizing: border-box; /* includes padding and borders within the specified width */
+  width: 100%; /* fills the available width of its parent container */
+}
+
+/* Recipe image - mobile first */
+.recipe__image {
+  display: block; /* removes the baseline gap associated with inline images */
+  width: 100%; /* fills the available width of the recipe card */
+  height: auto; /* preserves the image's original aspect ratio */
+  border-radius: 0; /* keeps the image corners square on mobile */
+  margin-bottom: 0; /* prevents additional spacing below the image on mobile */
+}
+
+/* Recipe content - mobile first */
+.recipe__content {
+  padding: 2rem; /* adds 32px of breathing room around the recipe text on mobile */
+}
+
+/* ==================== PREPARATION TIME ==================== */
+
+/* Preparation time box */
+.prep-time {
+  background-color: hsl(330, 100%, 98%); /* Rose 50 */
+  border-radius: 0.75rem; /* rounds the corners of the pink box by 12px */
+  padding: 1.75rem; /* adds 28px of interior spacing */
+  margin-top: 2rem; /* creates 32px of space between the intro paragraph and the pink box */
+  margin-bottom: 2rem; /* creates 32px of space between the pink box and the ingredients section */
+}
+
+/* Preparation time heading */
+.prep-time h2 {
+  font-family: 'Outfit', sans-serif; /* overrides the Young Serif heading font */
+  font-size: 1.25rem; /* sets the preparation time heading to 20px */
+  font-weight: 600; /* sets the preparation time heading to semi-bold */
+  color: hsl(332, 51%, 32%); /* Rose 800 */
+  margin-bottom: 1rem; /* creates 16px of space beneath the heading */
+}
+
+/* Preparation time bullets */
+.prep-time li::marker {
+  color: hsl(332, 51%, 32%); /* applies Rose 800 to the preparation time bullets */
+}
+
+/* ==================== LISTS ==================== */
+
+ul, ol {
+  margin: 0; /* removes the browser's default external list spacing */
+  padding-left: 1.5rem; /* indents the list to accommodate bullets and numbers */
+}
+
+li {
+  padding-left: 1rem; /* creates 16px of space between the marker and its text */
+}
+
+/* Ingredients bullets and instruction numbers */
+.ingredients li::marker,
+.instructions li::marker {
+  color: hsl(14, 45%, 36%); /* applies Brown 800 to both lists' markers */
+}
+
+/* Bold instruction numbers */
+.instructions li::marker {
+  font-weight: 700; /* makes the numbered instruction markers bold */
+}
+
+/* Spacing between list items */
+.prep-time li:not(:last-child),
+.ingredients li:not(:last-child),
+.instructions li:not(:last-child) {
+  margin-bottom: 0.5rem; /* creates an 8px gap between items while excluding the final item */
+}
+
+/* ==================== SECTION DIVIDERS ==================== */
+
+.ingredients,
+.instructions {
+  border-bottom: 1px solid hsl(30, 18%, 87%); /* creates a thin Stone 150 horizontal divider */
+  padding-bottom: 2rem; /* creates 32px of interior space above the divider */
+  margin-bottom: 2rem; /* creates 32px of exterior space below the divider */
+}
+
+/* ==================== NUTRITION TABLE ==================== */
+
+.nutrition p {
+  margin-bottom: 1rem; /* creates 16px of space between the introductory paragraph and the table */
+}
+
+/* Nutrition table */
+.nutrition table {
+  width: 100%; /* makes the table fill the available content width */
+  border-collapse: collapse; /* combines adjacent borders into continuous lines */
+}
+
+/* Nutrition table cells */
+.nutrition th,
+.nutrition td {
+  text-align: left; /* left-aligns the contents of both columns */
+  padding: 0.75rem 2rem; /* adds 12px of vertical padding and 32px of horizontal padding */
+  width: 50%; /* divides the table into two equally sized columns */
+}
+
+/* Nutrition labels */
+.nutrition th {
+  font-weight: 400; /* overrides the browser's default bold table heading weight */
+}
+
+/* Nutrition values */
+.nutrition td {
+  color: hsl(14, 45%, 36%); /* Brown 800 */
+  font-weight: 700; /* makes the nutritional values bold */
+  padding-left: 0.5rem; /* overrides the shared left padding to align values with the mockup */
+}
+
+/* Nutrition row dividers */
+.nutrition tr:not(:last-child) {
+  border-bottom: 1px solid hsl(30, 18%, 87%); /* adds a Stone 150 divider beneath every row except the last */
+}
+
+/* ==================== ATTRIBUTION ==================== */
+
+.attribution {
+  font-size: 0.6875rem; /* sets the footer text size to 11px */
+  text-align: center; /* centers the attribution text horizontally */
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%); /* sets the attribution links to a specific shade of blue */
+}
+
+/* ==================== DESKTOP LAYOUT ==================== */
+
+@media (min-width: 48rem) { /* applies desktop styles at viewport widths of 768px and above */
+
+  body {
+    background-color: hsl(30, 54%, 90%); /* restores the Stone 100 beige background */
+  }
+
+  .recipe {
+    max-width: 46rem; /* limits the recipe card's width to 736px */
+    padding: 2.5rem; /* adds 40px of interior spacing */
+    border-radius: 1.5rem; /* rounds the recipe card's corners by 24px */
+    margin: 7.5rem auto; /* adds 120px of vertical spacing and centers the card horizontally */
+  }
+
+  .recipe__image {
+    border-radius: 0.75rem; /* rounds the image's corners by 12px */
+    margin-bottom: 2rem; /* creates 32px of space between the image and the title */
+  }
+
+  .recipe__content {
+    padding: 0; /* removes the wrapper's padding because the desktop card already provides it */
+  }
+
+  h1 {
+    font-size: 2.5rem; /* increases the desktop title size to 40px */
+  }
+}

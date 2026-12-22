@@ -1,0 +1,278 @@
+.attribution {
+  padding: 1rem; /* space around the credit line */
+  font-size: 11px; /* small credit text */
+  text-align: center; /* centered under the footer */
+}
+.attribution a {
+  color: var(--white); /* white links: the old dark blue was hard to read on the blue page */
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("./assets/fonts/inter/inter-variable.ttf") format("truetype");
+  font-weight: 400 500; /* variable font: one file covers a range of weights, not a single weight */
+}
+
+* { margin: 0; } /* remove the spacing browsers add by default */
+ul { list-style: none; padding: 0; } /* no bullets, no indent */
+
+/* hides text on screen but keeps it for screen readers */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* colors from style-guide.md, stored as variables so I can change each one in one place */
+:root {
+  --white: hsl(0, 0%, 100%);
+  --blue-200: hsl(224, 100%, 95%);
+  --blue-400: hsl(220, 100%, 64%);
+  --blue-600: hsl(228, 100%, 60%);
+  --blue-700: hsl(228, 99%, 58%);
+}
+
+body {
+  background-color: var(--blue-700); /* picked 700 over 600 by eye; it matched the design closer */
+  color: var(--white);
+  font-family: "Inter", sans-serif; /* sans-serif is the fallback if Inter fails to load */
+  font-size: 0.875rem; /* 14px default: most text on the page is this size */
+}
+
+.hero-description {
+  font-size: 1.0625rem;
+}
+
+h1 {
+  font-size: 2.75rem; /* mobile size; bumps to 4rem in the desktop media query */
+  font-weight: 500; /* medium, overriding the browser's default bold */
+  line-height: 1.1;
+}
+
+h3 {
+  font-size: 1.125rem;
+  font-weight: 500; /* medium, overriding the browser's default bold */
+}
+
+.stat-number {
+  font-size: 2.25rem;
+  grid-area: number;    /* number → top right cell */
+justify-self: end;    /* pushes it to the right edge of that cell */
+}
+
+.stat-card {
+  display: grid;
+  grid-template-areas: /* card map: icon + number on top, empty stretch space, then title and description */
+    "icon number"
+    ". ."
+    "title title"
+    "description description";
+    min-height: 20.5rem; /* 328px */
+grid-template-rows: auto 1fr auto auto;
+}
+
+.stat-card img { grid-area: icon; }     /* icon → top left */
+.stat-card h3 { grid-area: title; }     /* title → bottom */
+.stat-description { grid-area: description; } /* description → under the title */
+
+/* ===== Phone layout (mobile-first base) ===== */
+
+*, *::before, *::after {
+  box-sizing: border-box; /* padding counts inside an element's size, so min-height: 328px stays 328px */
+}
+
+header {
+  padding: 1.5rem; /* 24px of space around the logo */
+  border-bottom: 1px solid var(--blue-400); /* hairline under the nav */
+}
+
+header p::before {
+  content: ""; /* empty decorative piece, no text */
+  display: inline-block; /* lets it have a width and height while staying on the text line */
+  width: 0.625rem; /* 10px wide dot */
+  height: 0.625rem; /* 10px tall dot */
+  margin-right: 0.375rem; /* 6px gap between the dot and "Bridge Collective" */
+  border-radius: 50%; /* turns the square into a circle */
+  background-color: var(--white); /* white dot */
+}
+
+main > section:first-child {
+  padding: 3.5rem 2rem; /* 56px top and bottom, 32px left and right around the hero */
+}
+
+.hero-description {
+  margin-top: 1.5rem; /* 24px between the headline and the paragraph */
+  line-height: 1.65; /* roomier lines, matching the design's paragraph */
+  color: var(--blue-200); /* lighter blue text from the style guide */
+}
+
+.stat-list {
+  display: grid; /* stacks the cards and lets the gap trick work */
+  gap: 1px; /* 1px space between cards: the hairlines */
+
+    background-color: var(--blue-400); /* the "grout" color that shows through the gaps */
+  border-block: 1px solid var(--blue-400); /* hairlines above the first card and below the last */
+}
+
+.stat-card {
+  padding: 1.5rem; /* 24px around everything inside a card */
+  background-color: var(--blue-700); /* paints over the ul's lighter blue, leaving only the gaps visible */
+}
+
+.stat-number {
+  line-height: 1; /* no extra space above or below the big number */
+}
+
+.stat-description {
+  margin-top: 0.25rem; /* 4px between the title and the description */
+  color: var(--blue-200); /* lighter blue, like the design */
+}
+
+footer {
+  padding: 1.5rem; /* 24px around the footer text */
+  line-height: 1.6; /* a little space between the two footer lines */
+}
+
+/* ===== Tablet: 768px and up ===== */
+@media (min-width: 48rem) { /* 768px: switch to tablet layout */
+
+  .stat-list {
+    grid-template-columns: 1fr 1fr; /* cards become 2 columns; the 1px gap draws the line between them */
+  }
+}
+
+/* ===== Desktop: 1024px and up ===== */
+@media (min-width: 64rem) { /* 1024px: switch to desktop layout */
+
+  header {
+    padding: 1.5rem 3rem; /* 24px top/bottom, 48px left/right, like the design */
+  }
+
+  main {
+    display: grid; /* puts the hero and the stats side by side */
+    grid-template-columns: 9fr 11fr; /* hero gets ~45% of the width, stats ~55%, like the design */
+    border-bottom: 1px solid var(--blue-400); /* hairline between the page and the footer */
+  }
+
+  main > section:first-child {
+    display: flex; /* lets the hero content be centered vertically */
+    flex-direction: column; /* keeps the headline above the paragraph */
+    justify-content: center; /* centers the hero text top-to-bottom */
+    padding: 3rem; /* 48px around the hero */
+  }
+
+  main > section:last-child {
+    border-left: 1px solid var(--blue-400); /* hairline between the hero and the stats */
+  }
+
+  h1 {
+    font-size: 4rem; /* 64px desktop headline (the mobile size was 2.75rem) */
+    max-width: 26rem; /* ~416px: wide enough for "for every child." but too narrow for "A classroom for", so it breaks like the design */
+  }
+
+  .hero-description {
+    max-width: 25rem; /* ~400px, so the paragraph wraps like the design instead of stretching */
+  }
+
+  .stat-list {
+    border-block: none; /* header and footer lines already frame the stats on desktop */
+  }
+
+  footer {
+    display: flex; /* puts the two footer lines side by side */
+    justify-content: space-between; /* copyright on the left, charity number on the right */
+    padding: 1.5rem 3rem; /* match the header's side spacing */
+  }
+}
+
+/* ===== Menu (no JavaScript: popover) ===== */
+
+header {
+  display: flex; /* puts the logo and the hamburger on one row */
+  justify-content: space-between; /* logo far left, hamburger far right */
+  align-items: center; /* lines them up vertically */
+}
+
+.menu-button,
+.close-button {
+  display: grid; /* makes centering the icon easy */
+  place-items: center; /* centers the icon inside the button */
+  padding: 0.25rem; /* small hit area around the icon */
+  border: none; /* removes the browser's button border */
+  background: none; /* removes the browser's gray button background */
+  cursor: pointer; /* hand cursor on hover, so it looks clickable */
+}
+
+.menu {
+  inset: 4.5rem 0 auto 0; /* starts right under the 72px header, full width, height fits the links */
+  width: 100%; /* full width on phones */
+  margin: 0; /* undoes the browser's default centering of popovers */
+  padding: 3rem 1.5rem; /* space around the links */
+  border: none; /* removes the browser's default popover border */
+  background-color: var(--blue-700); /* same blue as the page */
+  color: var(--white); /* white link text */
+}
+
+.menu::backdrop {
+  top: 4.5rem; /* the dark overlay starts under the header, so the header stays bright */
+  background-color: hsl(0, 0%, 0%, 0.25); /* black at 25% opacity, from the style guide */
+}
+
+.close-button {
+  position: fixed; /* pins the X to the screen, on top of the hamburger */
+  top: 1.5rem; /* same distance from the top as the hamburger */
+  right: 1.5rem; /* same distance from the right as the hamburger */
+  background-color: var(--blue-700); /* covers the hamburger underneath */
+}
+
+.menu-list {
+  display: grid; /* stacks the links */
+  gap: 0.5rem; /* 8px between links */
+  text-align: center; /* centered on phones, like the design */
+  font-size: 2rem; /* 32px links */
+  font-weight: 500; /* medium weight */
+  letter-spacing: -0.02em; /* slightly tighter letters, like the design */
+}
+
+.menu-list a {
+  color: var(--white); /* white links */
+  text-decoration: none; /* no underline */
+}
+
+/* ===== Hover and focus ===== */
+
+.menu-list a:hover {
+  color: var(--blue-200); /* links turn light blue on hover */
+}
+
+.stat-card:hover {
+  background-color: hsl(228, 100%, 63%); /* card lightens on hover; estimated from active-states.jpg */
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--white); /* white ring for keyboard users */
+  outline-offset: 4px; /* a little space between the ring and the element */
+}
+
+/* ===== Desktop menu ===== */
+@media (min-width: 64rem) { /* 1024px and up */
+
+  .menu {
+    inset: 4.5rem 0 0 auto; /* pinned to the right, from under the header to the bottom */
+    width: max(27.5vw, 20rem); /* one stat column wide (27.5% of the screen), like the design; never thinner than 320px so "Annual Report" fits */
+    height: auto; /* stretches top to bottom instead of fitting the links */
+    padding: 3.5rem 3rem; /* space around the links */
+  }
+
+  .menu-list {
+    text-align: right; /* right-aligned on desktop, like the design */
+  }
+
+  .close-button {
+    right: 3rem; /* matches the desktop hamburger's 48px side spacing */
+  }
+}

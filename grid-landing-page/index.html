@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Grid landing page</title>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Nav -->
+<header>
+  <p>Bridge Collective</p> <!-- logo text; the dot is drawn in CSS -->
+  <button class="menu-button" popovertarget="menu" aria-label="Open menu"> <!-- popovertarget opens the element with id="menu"; aria-label gives the icon-only button a name -->
+    <img src="assets/images/icon-menu.svg" alt=""> <!-- decorative: the aria-label already names the button -->
+  </button>
+</header>
+
+ <main>
+  <!-- Hero -->
+  <section>
+    <h1>A classroom for every child.</h1>
+    <p class="hero-description">We fund the schools, train the teachers, and measure what works — so every child we reach today becomes a graduate tomorrow.</p>
+  </section>
+
+  <!-- Stats -->
+<section>
+  <h2 class="visually-hidden">Our impact in numbers</h2> <!-- hidden on screen, but screen readers still announce it so the stats section has a heading -->
+
+  <ul class="stat-list"> <!-- a list, because the four stats are a set of related items -->
+    <li class="stat-card"> <!-- heading comes first so screen reader users hear the topic before the number; CSS will move the number up visually -->
+      <img src="assets/images/icon-sparkle.svg" alt=""> <!-- decorative: empty alt so screen readers skip it -->
+      <h3>Students reached</h3>
+      <p class="stat-number">2.4M</p>
+      <p class="stat-description">Across 31 countries since 2011.</p>
+    </li>
+    <li class="stat-card">
+      <img src="assets/images/icon-plus.svg" alt="">
+      <h3>Schools partnered</h3>
+      <p class="stat-number">1,284</p>
+      <p class="stat-description">In 14 countries, from Kenya to Guatemala.</p>
+    </li>
+    <li class="stat-card">
+      <img src="assets/images/icon-arrow-right.svg" alt="">
+      <h3>Teachers trained</h3>
+      <p class="stat-number">38K</p>
+      <p class="stat-description">Equipped with modern tools and methodology.</p>
+    </li>
+    <li class="stat-card">
+      <img src="assets/images/icon-trending-up.svg" alt="">
+      <h3>Graduation lift</h3>
+      <p class="stat-number">3.1×</p>
+      <p class="stat-description">Partner schools outperform national averages 3x.</p>
+    </li>
+  </ul>
+</section>
+</main>
+
+  <!-- Footer -->
+<footer>
+  <p>© 2026 Bridge Collective</p>
+  <p>Registered charity 12345678</p>
+</footer>
+
+  <!-- Menu panel: hidden until the hamburger opens it -->
+<nav id="menu" class="menu" popover aria-label="Main menu"> <!-- popover: hidden by default, opened by any button pointing at id="menu" -->
+  <button class="close-button" popovertarget="menu" popovertargetaction="hide" aria-label="Close menu"> <!-- "hide" means this button only closes the menu -->
+    <img src="assets/images/icon-close.svg" alt=""> <!-- decorative X icon -->
+  </button>
+  <ul class="menu-list"> <!-- the five menu links -->
+    <li><a href="#">About</a></li> <!-- "#" is a placeholder link -->
+    <li><a href="#">Our Work</a></li>
+    <li><a href="#">Partners</a></li>
+    <li><a href="#">Annual Report</a></li>
+    <li><a href="#">Donate</a></li>
+  </ul>
+</nav>
+
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="https://guerz.lol">Guerz</a>.
+  </div>
+</body>
+</html>

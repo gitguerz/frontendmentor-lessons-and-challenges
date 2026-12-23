@@ -23,6 +23,27 @@
 
           <!-- Newest completed challenge -->
           <li class="gallery__item"> <!-- one list item per card -->
+            <article class="card"> <!-- card for the grid landing page -->
+              <img class="card__image" src="grid-landing-page/screenshot-desktop.png" alt="Desktop view of the grid landing page: a bright blue page with the headline A classroom for every child on the left and a two-by-two grid of impact stats on the right, split by thin lines" width="1200" height="900" loading="lazy"> <!-- desktop screenshot; width and height stop layout shift -->
+              <div class="card__body"> <!-- text wrapper -->
+                <h3 class="card__title">Grid landing page</h3> <!-- card heading, one level under the h2 -->
+                <p class="card__date">Shipped <time datetime="2026-12-21">December 21, 2026</time></p> <!-- when I finished it; <time> gives machines the ISO date -->
+                <p class="card__text">CSS Grid with grid-template-areas, a mobile-first layout, hairline dividers from grid gaps, and a popover menu with no JavaScript.</p> <!-- what I practiced -->
+                <ul class="card__tags"> <!-- skills used -->
+                  <li class="card__tag">HTML</li> <!-- tag -->
+                  <li class="card__tag">CSS</li> <!-- tag -->
+                  <li class="card__tag">CSS Grid</li> <!-- tag -->
+                  <li class="card__tag">Mobile-first</li> <!-- tag -->
+                </ul> <!-- end of tags -->
+                <p class="card__links"> <!-- the two links -->
+                  <a class="card__link card__link--live" href="grid-landing-page/">View the grid landing page live</a> <!-- opens the live build -->
+                  <a class="card__link card__link--code" href="https://github.com/gitguerz/frontendmentor-lessons-and-challenges/tree/main/grid-landing-page">See the grid landing page code</a> <!-- opens the folder on GitHub -->
+                </p> <!-- end of links -->
+              </div> <!-- end of card body -->
+            </article> <!-- end of grid landing page card -->
+          </li> <!-- end of list item -->
+
+          <li class="gallery__item"> <!-- one list item per card -->
             <article class="card"> <!-- card for the recipe page -->
               <img class="card__image" src="recipe-page/screenshot-desktop.png" alt="Desktop view of the recipe page: a white card on a beige background with a photo of a folded omelette, the title Simple Omelette Recipe, a short intro, and the top of a pink preparation time box" width="1280" height="720" loading="lazy"> <!-- desktop screenshot; width and height stop layout shift -->
               <div class="card__body"> <!-- text wrapper -->
